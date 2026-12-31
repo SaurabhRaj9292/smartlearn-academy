@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Local Bitcoin Key Generator</title>
+  <link rel="stylesheet" href="bitcoin.css" />
+</head>
+<body>
+  <main>
+    <h1>Local Bitcoin Key Generator</h1>
+    <p>This page generates a secp256k1 private key, public key and legacy Bitcoin address entirely in your browser. No data is sent anywhere.</p>
+    <p class="warning">For learning only. This code is not audited. Do not use it for real funds.</p>
+    <button id="generate-wallet" type="button">Generate wallet</button>
+    <p id="wallet-error" class="error" role="alert"></p>
+    <section id="wallet-output" hidden>
+      <h2>Private key (hex)</h2>
+      <code id="private-key"></code>
+      <h2>Private key (decimal)</h2>
+      <code id="private-key-decimal"></code>
+      <h2>Public key (compressed hex)</h2>
+      <code id="public-key"></code>
+      <h2>Bitcoin address</h2>
+      <code id="bitcoin-address"></code>
+    </section>
+  </main>
+  <script src="bitcoin.js"></script>
+</body>
+</html>
